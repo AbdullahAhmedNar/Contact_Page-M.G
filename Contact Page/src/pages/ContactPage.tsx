@@ -41,6 +41,14 @@ const Icon = {
       />
     </svg>
   ),
+  TikTok: () => (
+    <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true">
+      <path
+        d="M16.8 3c.2 1.1.9 2.1 1.8 2.8.8.6 1.7 1 2.7 1v3a8 8 0 0 1-3.2-.7v6.1c0 3.4-2.8 6.2-6.2 6.2s-6.2-2.8-6.2-6.2S8.5 9 11.9 9c.3 0 .5 0 .8.1v3.1a3.1 3.1 0 1 0 2.1 2.9V3h2Z"
+        fill="currentColor"
+      />
+    </svg>
+  ),
   Send: () => (
     <svg viewBox="0 0 24 24" className="h-5 w-5" aria-hidden="true">
       <path d="m3 11 18-8-6 18-3-7-9-3Z" fill="none" stroke="currentColor" strokeWidth="1.8" />
@@ -66,6 +74,9 @@ const Icon = {
 const getSocialMeta = (label: string) => {
   if (label.includes('Facebook')) {
     return { title: 'صفحة فيسبوك', subtitle: 'المتجر الرسمي', icon: <Icon.Facebook /> };
+  }
+  if (label.includes('TikTok')) {
+    return { title: 'صفحة تيك توك', subtitle: 'فيديوهات وعروض جديدة', icon: <Icon.TikTok /> };
   }
   if (label.includes('Telegram')) {
     return { title: 'قناة تيليجرام', subtitle: 'تحديثات وتنبيهات', icon: <Icon.Telegram /> };
