@@ -2,6 +2,7 @@ import { SOCIAL_LINKS } from '../lib/constants';
 
 const iconByLabel = (label: string) => {
   if (label.includes('Facebook')) return 'f';
+  if (label.includes('TikTok')) return '♪';
   if (label.includes('Telegram')) return '✈';
   if (label.includes('WhatsApp')) return '🟢';
   return '↗';
