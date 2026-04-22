@@ -33,6 +33,10 @@ export const SOCIAL_LINKS: SocialItem[] = [
     label: 'Telegram',
     href: 'https://t.me/MG_Fabrics',
   },
+  {
+    label: 'TikTok',
+    href: 'https://www.tiktok.com/@m.g_fabric?_r=1&_t=ZS-95jfiKs8ImC',
+  },
 ];
 
 export const PRIMARY_WHATSAPP_LINK =
